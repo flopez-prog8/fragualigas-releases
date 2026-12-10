@@ -1,9 +1,9 @@
 {
-    "versionCode":  5,
-    "versionName":  "1.3.0",
-    "apkUrl":  "https://github.com/flopez-prog8/fragualigas-releases/releases/download/v1.3.0/fragualigas-1.3.0.apk",
-    "sha256":  "86DD1C890278FF21D291F5983B870526D2FFB3EB74E0557C4415CF22D0174048",
-    "notas":  "Torneos suizos online: crea ligas suizas, genera rondas con validación en servidor, gestiona retiradas, corrige resultados de rondas anteriores sin borrarlas y soporte de BYEs online. Compatibilidad con ligas Round Robin existentes.",
-    "minVersionCodeSoportado":  4,
-    "publicadoEn":  "2026-11-26"
+    "versionCode":  6,
+    "versionName":  "1.4.0",
+    "apkUrl":  "https://github.com/flopez-prog8/fragualigas-releases/releases/download/v1.4.0/fragualigas-1.4.0.apk",
+    "sha256":  "6ED72D654680B1DF3A59FDD12F4E310EE46B15AE0DBDD67068B6280A1C730F17",
+    "notas":  "Formatos limitados online: Draft con pods sincronizados (distribución, movimientos, estados y bloqueo de la primera ronda), Sellado y Presentación con checklist de entrega, colecciones desde Scryfall con caché offline de 24 h y cambio de sistema o formato solo antes de empezar. Incluye validación y permisos en Supabase, con Round Robin y Suizo sin regresiones.",
+    "minVersionCodeSoportado":  1,
+    "publicadoEn":  "2026-12-10"
 }
