@@ -1,9 +1,9 @@
 {
-    "versionCode":  7,
-    "versionName":  "1.5.0",
-    "apkUrl":  "https://github.com/flopez-prog8/fragualigas-releases/releases/download/v1.5.0/fragualigas-1.5.0.apk",
-    "sha256":  "73ADF686D55D386C2156E03D6ACC1F3C1258E9BE4FE88E55E589D6F8D34A39EB",
-    "notas":  "Nuevo límite de tiempo por partida en ligas locales, online y contador libre, con cuenta atrás y aviso TURNOS en rojo al agotarse sin bloquear el juego. El reloj ya no se reinicia entre juegos de un mejor-de. Números de vida más grandes y selector de fondo en espejo para el 1 contra 1.",
-    "minVersionCodeSoportado":  7,
-    "publicadoEn":  "2026-12-10"
+  "versionCode": 7,
+  "versionName": "1.5.0",
+  "apkUrl": "https://github.com/flopez-prog8/fragualigas-releases/releases/download/v1.5.0/fragualigas-1.5.0.apk",
+  "sha256": "73ADF686D55D386C2156E03D6ACC1F3C1258E9BE4FE88E55E589D6F8D34A39EB",
+  "notas": "Nuevo límite de tiempo por partida en ligas locales, online y contador libre, con cuenta atrás y aviso TURNOS en rojo al agotarse sin bloquear el juego. El reloj ya no se reinicia entre juegos de un mejor-de. Números de vida más grandes y selector de fondo en espejo para el 1 contra 1.",
+  "minVersionCodeSoportado": 1,
+  "publicadoEn": "2026-12-10"
 }
